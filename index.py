@@ -55,13 +55,13 @@
 #         def - именем и возможно с параметрами или без
 
 # ООР - ООП - обекто ориетированное програмирование 
-ClassStudent:
+class Student:
     def __init__(self,fullname,age,group): # конструктор
         self.fullname = fullname # Атрибут класса
         self._age = age 
         self._group = group
 
     def info (self): #Метод класса
+        return self.fullname
 
-
-    
+s = Student()  
